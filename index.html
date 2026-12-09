@@ -9,12 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
 <style>
+@font-face{font-family:"MinecraftTen";src:url("fonts/MinecraftTen.afc85760.ttf") format("truetype");font-weight:100;font-style:normal}
 body{margin:0;background:#2d2d2d;color:#fff;font-family:'Inter',sans-serif}
 a{color:#4be07f}a:hover{color:#9af2b6}
 .w{max-width:1120px;margin:0 auto;padding:0 32px;box-sizing:border-box}
 .px{font-family:'Archivo','Inter',sans-serif;font-weight:800;text-transform:uppercase}
-@font-face{font-family:"MinecraftTen";src:url("fonts/MinecraftTen.afc85760.ttf") format("truetype");font-weight:100;font-style:normal}
-.button-text{display:inline-flex;place-content:center;place-items:center;min-width:176px;padding:0.75rem 1.4rem;box-sizing:border-box;border:0;text-decoration:none;background:linear-gradient(#009147,#008542);color:#fff;font-family:"MinecraftTen",'Archivo',sans-serif;font-size:1.4rem;font-weight:100;letter-spacing:.04em;text-transform:uppercase;text-shadow:0 3px 0 rgba(0,0,0,0.26);cursor:pointer;user-select:none;--border:#000;--top-border:#27ce40;--bottom-border:#064d2a;box-shadow:0 -3px 0 var(--top-border),0 3px 0 var(--bottom-border),-3px 0 0 #0c6e3d,3px 0 0 #0c6e3d,-2px -5px 0 var(--border),2px -5px 0 var(--border),-5px -2px 0 var(--border),5px -2px 0 var(--border),-2px 5px 0 var(--border),2px 5px 0 var(--border),-5px 2px 0 var(--border),5px 2px 0 var(--border)}
+.button-text{display:inline-flex;place-content:center;place-items:center;min-width:176px;height:auto;padding:.45rem .9rem .75rem;box-sizing:border-box;border:0;background:linear-gradient(#009147,#008542);color:#fff;text-decoration:none;font-family:'MinecraftTen','Archivo','Inter',sans-serif;font-size:1.4rem;font-weight:100;line-height:1;text-transform:uppercase;text-shadow:0 3px 0 rgba(0,0,0,.26);cursor:pointer;user-select:none;--border:#000;--top-border:#27ce40;--bottom-border:#064d2a;box-shadow:0 -3px 0 var(--top-border),0 3px 0 var(--bottom-border),-3px 0 0 #0c6e3d,3px 0 0 #0c6e3d,-2px -5px 0 var(--border),2px -5px 0 var(--border),-5px -2px 0 var(--border),5px -2px 0 var(--border),-2px 5px 0 var(--border),2px 5px 0 var(--border),-5px 2px 0 var(--border),5px 2px 0 var(--border)}
+.button-text span{transform:translateY(-3px)}
 .button-text:hover{background:linear-gradient(#0a9a50,#0a8f4c);color:#fff}
 .button-text:active{background:#008943;--top-border:#064d2a;--bottom-border:#27ce40}
 .button-text:focus-visible{outline:none;--border:#fff}
@@ -73,7 +74,7 @@ tbody tr:hover td{background:#2a2a2c}tbody tr:hover td.us{background:#1e4029}
 <h1 style="margin:0"><img src="images/hero_title.png" alt="Hoda Launcher" style="display:block;width:min(880px,88vw);height:auto;margin:0 auto;filter:drop-shadow(0 12px 28px rgba(0,0,0,.6))"></h1>
 <p style="margin:36px auto 8px;font-size:22px;font-weight:600;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.7)">A free, completely ad-free Minecraft: Java Edition launcher</p>
 <p style="margin:0 auto 40px;font-size:15px;color:#e0e0e0;text-shadow:1px 1px 0 rgba(0,0,0,.7)">Made by one developer in India. Not an official Minecraft product.</p>
-<div style="display:flex;gap:22px;justify-content:center;flex-wrap:wrap"><a class="button-text" href="#">Download</a><a class="button-text" href="#features">Features</a><a class="button-text" href="#compare">Compare</a></div>
+<div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap"><a class="button-text" href="#"><span>Download</span></a><a class="button-text" href="#features"><span>Features</span></a><a class="button-text" href="#compare"><span>Compare</span></a></div>
 </div>
 <a class="chev" href="#ram" aria-label="Scroll down"></a>
 </div>
