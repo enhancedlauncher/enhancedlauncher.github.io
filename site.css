@@ -214,10 +214,13 @@ td.us{color:var(--text);font-weight:600}
 .fcols li{margin:0 0 6px}
 .fcols a{color:var(--text2)}
 .fcols a:hover{color:var(--text);text-decoration:underline}
-.fbottom{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;margin-top:96px;font-size:13px;color:var(--text2)}
+.fbottom{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start;line-height:1.7;margin-top:96px;font-size:13px;color:var(--text2)}
 .fbottom a{text-decoration:underline;text-decoration-color:#bdbdbd;text-underline-offset:3px}
 .fbottom a:hover{color:var(--text)}
-.fbottom .r{text-align:right}
+.fbottom .r{text-align:right;line-height:1.7}
+.fnotice{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:16px;padding-top:16px;border-top:1px solid #e6e9e6;font-size:13px;color:var(--text2)}
+.fnotice a{text-decoration:underline;text-decoration-color:#bdbdbd;text-underline-offset:3px}
+.fnotice a:hover{color:var(--text)}
 
 /* Fixed licence note at the bottom of the window, as on the reference */
 .license-note{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:6px 0;font-size:11px;color:#444;background:linear-gradient(transparent,rgba(247,250,247,.92) 40%);pointer-events:none}
